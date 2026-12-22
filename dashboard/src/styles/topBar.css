@@ -1,0 +1,126 @@
+/* =================================
+   MAIN TOPBAR
+================================= */
+
+.topbar-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+  background: #ffffff;
+  box-shadow: 0 2px 12px rgba(20, 30, 50, 0.045);
+}
+
+/* =================================
+   MARKET INDICES
+================================= */
+
+.indices-container {
+  height: 42px;
+  padding: 0 4%;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  background: #ffffff;
+  border-bottom: 1px solid #f0f1f3;
+  box-sizing: border-box;
+}
+
+.indices-container .nifty,
+.indices-container .sensex {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.indices-container p {
+  margin: 0;
+}
+
+.indices-container .index {
+  color: #777e87;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.indices-container .index-points {
+  color: #303943;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.indices-container .percent {
+  color: #26a69a;
+  font-size: 11px;
+}
+
+/* =================================
+   NAVIGATION ROW
+================================= */
+
+.navigation-row {
+  min-height: 76px;
+  padding: 0 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+  box-sizing: border-box;
+}
+
+/* Menu */
+
+.navigation-row .menu-container {
+  position: relative !important;
+  width: auto !important;
+  min-height: 76px;
+  flex: 1;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+}
+
+/* Profile */
+
+.navigation-row .profile-menu-wrapper {
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+/* =================================
+   DASHBOARD CONTENT SPACING
+================================= */
+
+.dashboard-container {
+  padding-top: 135px;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+  .indices-container {
+    padding: 0 18px;
+    gap: 20px;
+  }
+
+  .navigation-row {
+    padding: 0 18px;
+    gap: 12px;
+  }
+
+  .navigation-row .menu-container {
+    min-height: 65px;
+  }
+
+  .dashboard-container {
+    padding-top: 120px;
+  }
+}

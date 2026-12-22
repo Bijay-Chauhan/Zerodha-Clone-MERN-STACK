@@ -1,0 +1,213 @@
+/* ==============================
+   FUNDS PAGE
+================================ */
+
+.funds {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 22px;
+  margin-bottom: 35px;
+  background: #fdfdfd;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+}
+
+.funds p {
+  margin: 0 auto 0 0;
+  color: #444;
+  font-size: 14px;
+}
+
+.funds .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 115px;
+  padding: 9px 18px;
+  border-radius: 3px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.funds .btn-green {
+  background: #4caf50;
+}
+
+.funds .btn-green:hover {
+  background: #388e3c;
+}
+
+.funds .btn-blue {
+  background: #387ed1;
+}
+
+.funds .btn-blue:hover {
+  background: #2868b2;
+}
+
+/* ==============================
+   FUNDS CONTENT LAYOUT
+================================ */
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 35px;
+  width: 100%;
+}
+
+.row > .col {
+  flex: 1;
+  min-width: 280px;
+}
+
+.row > .col > span {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.row > .col > span p {
+  margin: 0;
+  color: #444;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* ==============================
+   EQUITY TABLE
+================================ */
+
+.funds .table {
+  width: 100%;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.funds .table .data {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 17px 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.funds .table .data:last-child {
+  border-bottom: none;
+}
+
+.funds .table .data p {
+  margin: 0;
+  color: #666;
+  font-size: 13px;
+}
+
+.funds .table .data .imp {
+  color: #444;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.funds .table .data .colored {
+  color: #387ed1;
+}
+
+.funds .table hr {
+  margin: 0;
+  border: none;
+  border-top: 1px solid #e8e8e8;
+}
+
+/* ==============================
+   COMMODITY ACCOUNT CARD
+================================ */
+
+.commodity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  padding: 30px 20px;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  background: #fff;
+  text-align: center;
+}
+
+.commodity p {
+  margin: 0 0 22px;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.commodity .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 20px;
+  border-radius: 3px;
+  background: #387ed1;
+  color: #fff;
+  font-size: 13px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.commodity .btn:hover {
+  background: #2868b2;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+  .funds {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .funds p {
+    flex: 1 1 100%;
+    margin-bottom: 5px;
+  }
+
+  .row {
+    gap: 25px;
+  }
+
+  .row > .col {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .funds {
+    padding: 15px;
+  }
+
+  .funds .btn {
+    flex: 1;
+    min-width: 0;
+    padding: 9px 12px;
+  }
+
+  .funds .table .data {
+    padding: 14px 12px;
+  }
+
+  .funds .table .data p {
+    font-size: 12px;
+  }
+
+  .funds .table .data .imp {
+    font-size: 13px;
+  }
+}

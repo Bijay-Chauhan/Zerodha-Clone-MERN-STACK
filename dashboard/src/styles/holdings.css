@@ -1,0 +1,151 @@
+/* ================================
+   HOLDINGS PAGE
+================================ */
+
+.content .title {
+  font-size: 21px;
+  font-weight: 500;
+  color: #424242;
+  margin-bottom: 28px;
+}
+
+/* Holdings Table */
+
+.order-table {
+  width: 100%;
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 4px;
+  margin-bottom: 35px;
+}
+
+.order-table table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.order-table th {
+  color: #9b9b9b;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: right;
+  padding: 16px 14px;
+  border-bottom: 1px solid #eeeeee;
+  background: #fafafa;
+}
+
+.order-table th:first-child,
+.order-table td:first-child {
+  text-align: left;
+  padding-left: 20px;
+}
+
+.order-table td {
+  padding: 15px 14px;
+  color: #444444;
+  text-align: right;
+  border-bottom: 1px solid #f1f1f1;
+  font-size: 13px;
+  transition: background 0.2s ease;
+}
+
+.order-table tbody tr:last-child td,
+.order-table table tr:last-child td {
+  border-bottom: none;
+}
+
+.order-table tr:hover td {
+  background: #fafafa;
+}
+
+/* Profit and Loss */
+
+.order-table td.profit {
+  color: #26a69a;
+  font-weight: 500;
+}
+
+.order-table td.loss {
+  color: #df514c;
+  font-weight: 500;
+}
+
+/* Investment Summary */
+
+.content .row {
+  display: flex;
+  align-items: flex-start;
+  gap: 65px;
+  margin: 35px 0;
+  padding: 25px 20px;
+  border-top: 1px solid #eeeeee;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.content .row .col {
+  flex: 1;
+}
+
+.content .row .col h5 {
+  font-size: 21px;
+  font-weight: 500;
+  color: #424242;
+  margin: 0 0 9px;
+}
+
+.content .row .col h5 span {
+  color: #777777;
+  font-size: 17px;
+}
+
+.content .row .col p {
+  font-size: 12px;
+  color: #999999;
+  margin: 0;
+}
+
+/* Graph Section */
+
+.content canvas {
+  max-width: 100%;
+}
+
+.content .row + div {
+  margin-top: 30px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .order-table table {
+    min-width: 850px;
+  }
+
+  .content .row {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .content .title {
+    font-size: 19px;
+    margin-bottom: 20px;
+  }
+
+  .content .row {
+    flex-direction: column;
+    gap: 22px;
+    padding: 20px 10px;
+  }
+
+  .content .row .col h5 {
+    font-size: 19px;
+  }
+
+  .order-table {
+    margin-bottom: 25px;
+  }
+}

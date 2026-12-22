@@ -1,0 +1,259 @@
+/* =========================================
+   ZERODHA PREMIUM NAVBAR
+========================================= */
+
+.navbar {
+  width: 100%;
+  min-height: 75px;
+  padding: 0 !important;
+  background: #ffffff !important;
+  border-bottom: 1px solid #eeeeee;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.025);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* NAVBAR CONTAINER */
+
+.navbar .container-fluid {
+  max-width: 1250px;
+  min-height: 75px;
+  margin: 0 auto;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+
+.navbar .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar .navbar-brand img {
+  display: block;
+  width: 135px;
+  height: auto;
+  object-fit: contain;
+  transition: opacity 0.25s ease;
+}
+
+.navbar .navbar-brand:hover img {
+  opacity: 0.75;
+}
+
+/* NAVBAR TOGGLER */
+
+.navbar .navbar-toggler {
+  display: none;
+  border: none;
+  background: transparent;
+  padding: 9px;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+/* =========================================
+   DESKTOP DRAWER
+========================================= */
+
+.navbar .drawer {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: auto;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  color: #424242;
+  overflow: visible;
+}
+
+.navbar .drawer-header {
+  display: none;
+}
+
+.navbar .drawer-body {
+  padding: 0;
+}
+
+.navbar .navbar-nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 38px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar .nav-item {
+  margin: 0;
+}
+
+.navbar .nav-link {
+  position: relative;
+  display: inline-block;
+  color: #555555 !important;
+  font-size: 15px;
+  font-weight: 400;
+  text-decoration: none;
+  padding: 10px 0 !important;
+  transition: color 0.25s ease;
+}
+
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 2px;
+  width: 0;
+  height: 2px;
+  background: #387ed1;
+  transition: width 0.25s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #387ed1 !important;
+}
+
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar .nav-link.active {
+  color: #387ed1 !important;
+  font-weight: 500;
+}
+
+.navbar .nav-link.disabled {
+  opacity: 0.75;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   TABLET & MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .navbar {
+    min-height: 68px;
+  }
+
+  .navbar .container-fluid {
+    min-height: 68px;
+    padding: 0 22px;
+  }
+
+  .navbar .navbar-brand img {
+    width: 125px;
+  }
+
+  .navbar .navbar-toggler {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navbar .navbar-toggler-icon {
+    width: 25px;
+    height: 25px;
+    background-size: 22px;
+  }
+
+  /* MOBILE DRAWER */
+
+  .navbar dialog.drawer {
+    position: fixed;
+    inset: 0 0 0 auto;
+    width: min(340px, 85vw);
+    height: 100dvh;
+    max-width: 340px;
+    max-height: 100dvh;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: #ffffff;
+    color: #424242;
+    box-shadow: -10px 0 35px rgba(0, 0, 0, 0.12);
+    overflow-y: auto;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+  }
+
+  .navbar dialog.drawer[open] {
+    display: block;
+    transform: translateX(0);
+  }
+
+  .navbar dialog.drawer::backdrop {
+    background: rgba(0, 0, 0, 0.35);
+  }
+
+  .navbar .drawer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 24px;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .navbar .drawer-title {
+    font-size: 20px;
+    font-weight: 500;
+    color: #424242;
+    margin: 0;
+  }
+
+  .navbar .drawer-body {
+    padding: 20px 24px;
+  }
+
+  .navbar .navbar-nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .navbar .nav-link {
+    display: block;
+    font-size: 16px;
+    padding: 13px 12px !important;
+    border-radius: 5px;
+  }
+
+  .navbar .nav-link:hover {
+    background: #f5f8fc;
+  }
+
+  .navbar .nav-link::after {
+    display: none;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .navbar .container-fluid {
+    padding: 0 16px;
+  }
+
+  .navbar .navbar-brand img {
+    width: 115px;
+  }
+
+  .navbar dialog.drawer {
+    width: 85vw;
+  }
+}

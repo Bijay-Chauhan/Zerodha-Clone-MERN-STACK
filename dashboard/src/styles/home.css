@@ -1,0 +1,59 @@
+/* =====================================
+   HOME PAGE – PROFESSIONAL LAYOUT
+===================================== */
+
+:root {
+  --primary-blue: #387ed1;
+  --dark-text: #222222;
+  --body-text: #666666;
+  --light-bg: #f8f9fb;
+  --border-color: #eeeeee;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: var(--dark-text);
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.home-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+/* Common container */
+
+.container {
+  max-width: 1140px;
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 991px) {
+  .container {
+    max-width: 94%;
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    max-width: 100%;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}

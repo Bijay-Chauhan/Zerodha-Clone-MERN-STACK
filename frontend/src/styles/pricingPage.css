@@ -1,0 +1,65 @@
+/* =====================================
+   ZERODHA PRICING PAGE
+===================================== */
+
+.pricing-page {
+  width: 100%;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+/* Common Section Layout */
+.pricing-page > section {
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Hero Section */
+.pricing-page .pricing-hero {
+  padding: 20px 20px 35px;
+  margin-top: 15px;
+}
+
+/* Open Account Section */
+.pricing-page .open-account {
+  margin: 20px auto 45px;
+}
+
+/* Brokerage Section */
+.pricing-page .brokerage-section {
+  margin: 35px auto 60px;
+  padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pricing-page .pricing-hero {
+    padding: 15px 15px 25px;
+    margin-top: 10px;
+  }
+
+  .pricing-page .open-account {
+    margin: 15px auto 30px;
+  }
+
+  .pricing-page .brokerage-section {
+    margin: 25px auto 40px;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pricing-page .pricing-hero {
+    padding: 10px 12px 20px;
+  }
+
+  .pricing-page .open-account {
+    margin: 10px auto 25px;
+  }
+
+  .pricing-page .brokerage-section {
+    margin: 20px auto 30px;
+    padding: 12px;
+  }
+}

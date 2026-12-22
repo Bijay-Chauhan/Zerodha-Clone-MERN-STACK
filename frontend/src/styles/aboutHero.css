@@ -1,0 +1,99 @@
+/* ==============================
+   ABOUT PAGE - HERO SECTION
+================================ */
+
+/* Main Hero Container */
+.container:has(> .row > h1.fs-2) {
+  max-width: 1140px;
+  margin: 20px auto 0 !important;
+  padding: 0 20px;
+}
+
+/* Heading Section */
+.container:has(> .row > h1.fs-2) > .row:first-child {
+  padding: 25px 15px 35px !important;
+  margin: 0 0 25px !important;
+}
+
+.container:has(> .row > h1.fs-2) > .row:first-child h1 {
+  color: #424242;
+  font-size: clamp(23px, 3vw, 30px) !important;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: -0.4px;
+  margin: 0;
+}
+
+/* Content Section */
+.container:has(> .row > h1.fs-2) > .row:last-child {
+  padding: 35px 15px 25px !important;
+  margin: 0 !important;
+  border-top: 1px solid #e8e8e8;
+}
+
+/* Two Columns */
+.container:has(> .row > h1.fs-2) > .row:last-child > .col-6 {
+  padding: 0 25px;
+}
+
+/* Paragraph Styling */
+.container:has(> .row > h1.fs-2) p {
+  color: #666;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.85;
+  margin-bottom: 22px;
+}
+
+.container:has(> .row > h1.fs-2) p:last-child {
+  margin-bottom: 0;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .container:has(> .row > h1.fs-2) {
+    margin-top: 10px !important;
+  }
+
+  .container:has(> .row > h1.fs-2) > .row:first-child {
+    padding: 20px 10px 25px !important;
+    margin-bottom: 15px !important;
+  }
+
+  .container:has(> .row > h1.fs-2) > .row:last-child {
+    padding: 25px 10px !important;
+  }
+
+  .container:has(> .row > h1.fs-2) > .row:last-child > .col-6 {
+    width: 100%;
+    padding: 0 12px;
+    margin-bottom: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .container:has(> .row > h1.fs-2) {
+    padding: 0 15px;
+    margin-top: 5px !important;
+  }
+
+  .container:has(> .row > h1.fs-2) > .row:first-child {
+    padding: 15px 5px 20px !important;
+  }
+
+  .container:has(> .row > h1.fs-2) > .row:first-child h1 {
+    font-size: 21px !important;
+    line-height: 1.5;
+  }
+
+  .container:has(> .row > h1.fs-2) > .row:last-child {
+    padding: 20px 5px !important;
+  }
+
+  .container:has(> .row > h1.fs-2) p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+  }
+}

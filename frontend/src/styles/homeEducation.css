@@ -1,0 +1,155 @@
+/* =====================================
+   EDUCATION SECTION
+===================================== */
+
+.container:has(img[src*="education.svg"]) {
+  max-width: 1200px;
+  margin: 100px auto !important;
+  padding: 25px 30px;
+}
+
+.container:has(img[src*="education.svg"]) > .row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  row-gap: 40px;
+}
+
+/* LEFT IMAGE */
+
+.container:has(img[src*="education.svg"]) > .row > .col-6:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container:has(img[src*="education.svg"]) > .row > .col-6:first-child img {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.container:has(img[src*="education.svg"])
+  > .row
+  > .col-6:first-child
+  img:hover {
+  transform: translateY(-5px);
+}
+
+/* RIGHT CONTENT */
+
+.container:has(img[src*="education.svg"]) > .row > .col-6:last-child {
+  padding: 20px 35px;
+}
+
+.container:has(img[src*="education.svg"]) h1 {
+  color: #424242;
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: -0.8px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.container:has(img[src*="education.svg"]) p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 12px;
+}
+
+/* RESOURCE LINKS */
+
+.container:has(img[src*="education.svg"]) a {
+  display: inline-flex;
+  align-items: center;
+  color: #387ed1;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  margin-bottom: 28px;
+  transition: color 0.25s ease;
+}
+
+.container:has(img[src*="education.svg"]) a::after {
+  content: "→";
+  margin-left: 8px;
+  transition: margin-left 0.25s ease;
+}
+
+.container:has(img[src*="education.svg"]) a:hover {
+  color: #222;
+}
+
+.container:has(img[src*="education.svg"]) a:hover::after {
+  margin-left: 14px;
+}
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 768px) {
+  .container:has(img[src*="education.svg"]) {
+    margin: 65px auto !important;
+    padding: 20px;
+  }
+
+  .container:has(img[src*="education.svg"]) > .row {
+    flex-direction: column;
+  }
+
+  .container:has(img[src*="education.svg"]) > .row > .col-6 {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .container:has(img[src*="education.svg"]) > .row > .col-6:first-child img {
+    max-width: 420px;
+  }
+
+  .container:has(img[src*="education.svg"]) > .row > .col-6:last-child {
+    padding: 15px 10px;
+    text-align: center;
+  }
+
+  .container:has(img[src*="education.svg"]) h1 {
+    font-size: 30px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 480px) {
+  .container:has(img[src*="education.svg"]) {
+    margin: 40px auto !important;
+    padding: 15px;
+  }
+
+  .container:has(img[src*="education.svg"]) > .row {
+    gap: 20px;
+  }
+
+  .container:has(img[src*="education.svg"]) h1 {
+    font-size: 27px;
+    letter-spacing: -0.5px;
+  }
+
+  .container:has(img[src*="education.svg"]) p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .container:has(img[src*="education.svg"]) a {
+    font-size: 15px;
+  }
+
+  .container:has(img[src*="education.svg"]) > .row > .col-6:first-child img {
+    max-width: 100%;
+  }
+}

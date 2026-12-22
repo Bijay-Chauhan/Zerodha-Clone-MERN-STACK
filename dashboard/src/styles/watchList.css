@@ -1,0 +1,279 @@
+/* =========================================
+   WATCHLIST CONTAINER
+========================================= */
+
+.watchlist-container {
+  width: 100%;
+  min-height: 100%;
+  padding: 22px 18px;
+  background: #ffffff;
+  border-right: 1px solid #eeeeee;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+/* =========================================
+   SEARCH BAR
+========================================= */
+
+.search-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 43px;
+  padding: 0 11px;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 3px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.search-container:focus-within {
+  border-color: #387ed1;
+  box-shadow: 0 0 0 3px rgba(56, 126, 209, 0.07);
+}
+
+.search {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  color: #424242;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 12px;
+}
+
+.search::placeholder {
+  color: #aaaaaa;
+}
+
+.counts {
+  flex-shrink: 0;
+  margin-left: 8px;
+  color: #999999;
+  font-size: 11px;
+}
+
+/* =========================================
+   STOCK LIST
+========================================= */
+
+.watchlist-container .list {
+  width: 100%;
+  max-height: 510px;
+  margin: 15px 0 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+  scrollbar-width: thin;
+  scrollbar-color: #d5d5d5 transparent;
+}
+
+.watchlist-container .list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.watchlist-container .list::-webkit-scrollbar-thumb {
+  background: #d5d5d5;
+  border-radius: 5px;
+}
+
+.watchlist-container .list li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 10px;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.2s ease;
+}
+
+.watchlist-container .list li:hover {
+  background: #f9fbfd;
+}
+
+/* =========================================
+   STOCK INFORMATION
+========================================= */
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+}
+
+.item > p {
+  margin: 0;
+  color: #444444;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.itemInfo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.itemInfo .percent {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.itemInfo .price {
+  min-width: 55px;
+  color: #444444;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: right;
+}
+
+/* =========================================
+   STOCK PRICE COLORS
+========================================= */
+
+.up {
+  color: #26a69a !important;
+}
+
+.down {
+  color: #df514c !important;
+}
+
+.itemInfo svg {
+  font-size: 17px;
+}
+
+/* =========================================
+   STOCK ACTION BUTTONS
+========================================= */
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  padding: 9px 0 3px;
+}
+
+.actions > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 27px;
+  padding: 0 9px;
+  border: none;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.actions .buy {
+  color: #ffffff;
+  background: #387ed1;
+}
+
+.actions .buy:hover {
+  background: #2867b1;
+}
+
+.actions .sell {
+  color: #ffffff;
+  background: #df514c;
+}
+
+.actions .sell:hover {
+  background: #c83e39;
+}
+
+.actions .action {
+  color: #666666;
+  background: #eeeeee;
+}
+
+.actions .action:hover {
+  color: #222222;
+  background: #e0e0e0;
+}
+
+.actions .icon {
+  font-size: 17px;
+}
+
+/* =========================================
+   DOUGHNUT CHART AREA
+========================================= */
+
+.watchlist-container canvas {
+  max-width: 100%;
+}
+
+.watchlist-container > div:last-child {
+  margin-top: 25px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+  .watchlist-container {
+    padding: 20px 14px;
+  }
+
+  .watchlist-container .list {
+    max-height: 450px;
+  }
+}
+
+@media (max-width: 768px) {
+  .watchlist-container {
+    padding: 18px;
+    border-right: none;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .watchlist-container .list {
+    max-height: 300px;
+  }
+
+  .watchlist-container .list li {
+    min-height: 54px;
+  }
+}
+
+@media (max-width: 480px) {
+  .watchlist-container {
+    padding: 15px 12px;
+  }
+
+  .search {
+    font-size: 11px;
+  }
+
+  .item > p,
+  .itemInfo .price {
+    font-size: 11px;
+  }
+
+  .actions button {
+    min-width: 31px;
+    height: 26px;
+    font-size: 10px;
+  }
+}

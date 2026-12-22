@@ -1,0 +1,127 @@
+/* =====================================
+   PRICING HERO SECTION
+===================================== */
+
+.pricing-hero {
+  max-width: 1140px;
+  margin: 15px auto 45px;
+  padding: 0 20px;
+}
+
+/* Heading Section */
+.pricing-hero .pricing-heading {
+  padding: 30px 15px 35px !important;
+  margin-top: 10px !important;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.pricing-hero .pricing-heading h1 {
+  color: #424242;
+  font-size: 34px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.pricing-hero .pricing-heading h3 {
+  color: #666;
+  font-size: 20px;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* Pricing Cards Row */
+.pricing-hero .pricing-cards {
+  padding: 40px 10px 20px !important;
+  margin-top: 15px !important;
+}
+
+/* Individual Pricing Card */
+.pricing-hero .pricing-card {
+  padding: 25px !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Pricing Illustrations */
+.pricing-hero .pricing-card img {
+  width: 100%;
+  max-width: 160px;
+  height: 110px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+/* Card Heading */
+.pricing-hero .pricing-card h1 {
+  color: #424242;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+/* Card Description */
+.pricing-hero .pricing-card p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .pricing-hero {
+    margin: 10px auto 30px;
+  }
+
+  .pricing-hero .pricing-heading {
+    padding: 25px 10px !important;
+  }
+
+  .pricing-hero .pricing-heading h1 {
+    font-size: 30px;
+  }
+
+  .pricing-hero .pricing-cards {
+    padding: 25px 5px !important;
+  }
+
+  .pricing-hero .pricing-card {
+    width: 100%;
+    padding: 20px !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .pricing-hero {
+    padding: 0 15px;
+  }
+
+  .pricing-hero .pricing-heading h1 {
+    font-size: 27px;
+  }
+
+  .pricing-hero .pricing-heading h3 {
+    font-size: 17px;
+  }
+
+  .pricing-hero .pricing-cards {
+    padding-top: 15px !important;
+  }
+
+  .pricing-hero .pricing-card img {
+    max-width: 135px;
+    height: 90px;
+  }
+
+  .pricing-hero .pricing-card h1 {
+    font-size: 18px;
+  }
+
+  .pricing-hero .pricing-card p {
+    font-size: 14px;
+  }
+}

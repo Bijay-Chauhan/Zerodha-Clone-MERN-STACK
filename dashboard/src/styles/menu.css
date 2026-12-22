@@ -1,0 +1,142 @@
+/* ================================
+   STICKY NAVIGATION
+================================ */
+
+.menu-container {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+
+  width: 100%;
+  min-height: 70px;
+  padding: 0 4%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.025);
+}
+
+/* Menu items */
+
+.menu-container .menus {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.menu-container .menus ul {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-container .menu {
+  position: relative;
+  margin: 0;
+  padding: 25px 0;
+  color: #666666;
+  font-size: 13px;
+  font-weight: 400;
+  transition: color 0.2s ease;
+}
+
+.menu-container .menu:hover,
+.menu-container .menu.selected {
+  color: #387ed1;
+}
+
+.menu-container .menu.selected::after {
+  content: "";
+  position: absolute;
+  bottom: 15px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #387ed1;
+}
+
+/* Profile */
+
+.menu-container .profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.menu-container .avatar {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e8f1fb;
+  color: #387ed1;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.menu-container .username {
+  margin: 0;
+  color: #555555;
+  font-size: 12px;
+}
+
+/* Divider */
+
+.menu-container hr {
+  height: 25px;
+  margin: 0;
+  border: none;
+  border-left: 1px solid #eeeeee;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .menu-container {
+    min-height: 65px;
+    padding: 0 15px;
+  }
+
+  .menu-container .menus {
+    gap: 12px;
+  }
+
+  .menu-container .menus ul {
+    gap: 15px;
+  }
+
+  .menu-container .menu {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 550px) {
+  .menu-container {
+    position: sticky;
+    top: 0;
+    overflow-x: auto;
+    gap: 20px;
+  }
+
+  .menu-container .menus {
+    gap: 15px;
+  }
+
+  .menu-container .menus ul {
+    gap: 18px;
+  }
+
+  .menu-container .profile {
+    display: none;
+  }
+}

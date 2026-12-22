@@ -1,0 +1,93 @@
+/* ==============================
+   PRODUCTS HERO SECTION
+================================ */
+
+.container:has(> .text-center h1) {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Main Content */
+.container:has(> .text-center h1) > .text-center {
+  margin-top: 35px !important;
+  padding: 25px 15px 45px;
+}
+
+/* Main Heading */
+.container:has(> .text-center h1) h1 {
+  color: #424242;
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: -0.6px;
+  margin-bottom: 15px;
+}
+
+/* Subtitle */
+.container:has(> .text-center h1) h3 {
+  color: #666 !important;
+  font-size: 21px !important;
+  font-weight: 400;
+  line-height: 1.6;
+  margin-top: 12px !important;
+}
+
+/* Description */
+.container:has(> .text-center h1) p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-top: 18px !important;
+}
+
+/* Link */
+.container:has(> .text-center h1) a {
+  color: #387ed1;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.container:has(> .text-center h1) a:hover {
+  color: #222;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .container:has(> .text-center h1) > .text-center {
+    margin-top: 20px !important;
+    padding: 20px 10px 35px;
+  }
+
+  .container:has(> .text-center h1) h1 {
+    font-size: 29px;
+  }
+
+  .container:has(> .text-center h1) h3 {
+    font-size: 18px !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .container:has(> .text-center h1) {
+    padding: 0 15px;
+  }
+
+  .container:has(> .text-center h1) > .text-center {
+    margin-top: 12px !important;
+    padding: 15px 5px 25px;
+  }
+
+  .container:has(> .text-center h1) h1 {
+    font-size: 25px;
+  }
+
+  .container:has(> .text-center h1) h3 {
+    font-size: 16px !important;
+  }
+
+  .container:has(> .text-center h1) p {
+    font-size: 14px;
+  }
+}

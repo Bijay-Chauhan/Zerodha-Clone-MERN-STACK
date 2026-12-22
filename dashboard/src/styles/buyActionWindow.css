@@ -1,0 +1,174 @@
+/* ================================
+   BUY ACTION WINDOW
+================================ */
+
+#buy-window {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+
+  width: 420px;
+  max-width: calc(100% - 30px);
+  padding: 0;
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  border-radius: 5px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.16);
+  overflow: hidden;
+}
+
+/* Input Section */
+
+#buy-window .regular-order {
+  padding: 30px 28px;
+}
+
+#buy-window .inputs {
+  display: flex;
+  gap: 18px;
+}
+
+#buy-window fieldset {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 8px 12px 10px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  transition: border-color 0.2s ease;
+}
+
+#buy-window fieldset:focus-within {
+  border-color: #387ed1;
+}
+
+#buy-window legend {
+  padding: 0 5px;
+  font-size: 12px;
+  color: #999999;
+}
+
+#buy-window input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #444444;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+#buy-window input::-webkit-inner-spin-button,
+#buy-window input::-webkit-outer-spin-button {
+  opacity: 1;
+}
+
+/* Footer and Buttons */
+
+#buy-window .buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 28px;
+  background: #fafafa;
+  border-top: 1px solid #eeeeee;
+}
+
+#buy-window .buttons > span {
+  color: #888888;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+#buy-window .buttons > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#buy-window .btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 65px;
+  padding: 9px 15px;
+  border: none;
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+#buy-window .btn-blue {
+  color: #ffffff;
+  background: #387ed1;
+}
+
+#buy-window .btn-blue:hover {
+  background: #2868b7;
+}
+
+#buy-window .btn-grey {
+  color: #555555;
+  background: #eeeeee;
+}
+
+#buy-window .btn-grey:hover {
+  background: #e1e1e1;
+}
+
+#buy-window .btn:active {
+  transform: translateY(1px);
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+  #buy-window .regular-order {
+    padding: 24px 18px;
+  }
+
+  #buy-window .buttons {
+    padding: 16px 18px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  #buy-window .buttons > div {
+    width: 100%;
+  }
+
+  #buy-window .buttons .btn {
+    flex: 1;
+  }
+}
+
+/* ================================
+   BUY MODAL BACKDROP
+================================ */
+
+body:has(#buy-window) {
+  overflow: hidden;
+}
+
+body:has(#buy-window)::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(25, 35, 45, 0.35);
+  backdrop-filter: blur(2px);
+}
+
+/* Keep the buy window above backdrop */
+
+#buy-window {
+  z-index: 1000;
+}

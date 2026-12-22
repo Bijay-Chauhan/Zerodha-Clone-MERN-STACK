@@ -1,0 +1,129 @@
+/* =================================
+   PRODUCT LEFT SECTION
+================================= */
+
+.left-section {
+  max-width: 1100px;
+  margin: 35px auto 65px;
+  padding: 0 25px;
+}
+
+.left-section .row {
+  align-items: center;
+}
+
+/* Product Image */
+.left-section .product-image {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: auto;
+}
+
+/* Product Content */
+.left-section .product-content {
+  padding: 20px 35px;
+}
+
+.left-section h1 {
+  color: #424242;
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.left-section p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* Product Links */
+.left-section .product-links {
+  display: flex;
+  gap: 28px;
+  margin-bottom: 28px;
+}
+
+.left-section a {
+  color: #387ed1;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.left-section a:hover {
+  color: #222;
+}
+
+/* App Store Badges */
+.left-section .store-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.left-section .store-links img {
+  width: 135px;
+  height: auto;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+.left-section .store-links img:hover {
+  transform: translateY(-3px);
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .left-section {
+    margin: 25px auto 45px;
+  }
+
+  .left-section .col-6 {
+    width: 100%;
+  }
+
+  .left-section .product-content {
+    padding: 25px 15px;
+    text-align: center;
+  }
+
+  .left-section .product-image {
+    max-width: 380px;
+  }
+
+  .left-section .product-links,
+  .left-section .store-links {
+    justify-content: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .left-section {
+    margin: 15px auto 35px;
+    padding: 0 15px;
+  }
+
+  .left-section h1 {
+    font-size: 25px;
+  }
+
+  .left-section p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .left-section .product-links {
+    gap: 20px;
+  }
+
+  .left-section .store-links img {
+    width: 115px;
+  }
+}

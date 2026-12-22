@@ -1,0 +1,597 @@
+/* =========================================
+   ZERODHA SUPPORT PORTAL
+   Professional & Premium Styling
+========================================= */
+
+.support-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  color: #424242;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.support-hero {
+  position: relative;
+  padding: 28px 0 75px;
+  background: #f8f9fb;
+  color: #424242;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.support-hero .container {
+  max-width: 1140px;
+}
+
+/* Top Navigation */
+
+.support-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0 24px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.support-navbar h4 {
+  margin: 0;
+  color: #222222;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+}
+
+.track-ticket-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 17px;
+  color: #387ed1;
+  background: #ffffff;
+  border: 1px solid #dce5f0;
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.track-ticket-btn:hover {
+  color: #245b9d;
+  background: #f1f6fc;
+  border-color: #b9cfe8;
+}
+
+/* Hero Layout */
+
+.support-hero-content {
+  padding-top: 68px;
+  align-items: center;
+}
+
+.support-hero-content h1 {
+  max-width: 570px;
+  margin-bottom: 18px;
+  color: #222222;
+  font-size: 43px;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -1.5px;
+}
+
+.support-hero-content > .col-md-7 > p {
+  max-width: 540px;
+  margin-bottom: 29px;
+  color: #777777;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Search Box */
+
+.support-search {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 590px;
+  height: 57px;
+  padding: 5px;
+  background: #ffffff;
+  border: 1px solid #dedede;
+  border-radius: 4px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.035);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.support-search:focus-within {
+  border-color: #387ed1;
+  box-shadow: 0 0 0 3px rgba(56, 126, 209, 0.08);
+}
+
+.support-search input {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  padding: 0 15px;
+  color: #333333;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.support-search input::placeholder {
+  color: #a0a0a0;
+}
+
+.support-search button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  color: #ffffff;
+  background: #387ed1;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.support-search button:hover {
+  background: #245b9d;
+}
+
+/* Quick Links */
+
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 11px 17px;
+  margin-top: 22px;
+}
+
+.quick-links span {
+  color: #888888;
+  font-size: 12px;
+}
+
+.quick-links a {
+  color: #387ed1;
+  font-size: 12px;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.quick-links a:hover {
+  border-bottom-color: #387ed1;
+}
+
+/* Featured Information Card */
+
+.featured-card {
+  max-width: 375px;
+  margin-left: auto;
+  padding: 31px 30px;
+  background: #ffffff;
+  border: 1px solid #eaeaea;
+  border-radius: 4px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.045);
+}
+
+.featured-label {
+  display: inline-block;
+  margin-bottom: 19px;
+  color: #387ed1;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.featured-card h3 {
+  margin-bottom: 13px;
+  color: #222222;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.featured-card p {
+  margin-bottom: 22px;
+  color: #777777;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.featured-card a {
+  color: #387ed1;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.featured-card a:hover {
+  color: #245b9d;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+  .support-hero {
+    padding-bottom: 60px;
+  }
+
+  .support-hero-content {
+    padding-top: 50px;
+  }
+
+  .support-hero-content h1 {
+    font-size: 36px;
+  }
+
+  .featured-card {
+    margin-top: 30px;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .support-hero {
+    padding: 22px 0 45px;
+  }
+
+  .support-navbar {
+    padding-bottom: 20px;
+  }
+
+  .support-navbar h4 {
+    font-size: 17px;
+  }
+
+  .support-hero-content {
+    padding-top: 38px;
+  }
+
+  .support-hero-content h1 {
+    font-size: 30px;
+    letter-spacing: -0.8px;
+  }
+
+  .support-hero-content > .col-md-7 > p {
+    font-size: 13px;
+  }
+
+  .support-search {
+    height: 52px;
+  }
+
+  .support-search input {
+    font-size: 12px;
+  }
+
+  .quick-links {
+    gap: 10px 13px;
+  }
+
+  .featured-card {
+    max-width: 100%;
+    margin-top: 32px;
+    padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .support-hero-content h1 {
+    font-size: 27px;
+  }
+
+  .track-ticket-btn {
+    padding: 8px 11px;
+    font-size: 11px;
+  }
+
+  .quick-links a,
+  .quick-links span {
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+   SUPPORT CATEGORIES
+========================================= */
+
+.support-tickets {
+  padding: 75px 0 85px;
+  background: #ffffff;
+}
+
+.support-tickets .container {
+  max-width: 1140px;
+}
+
+.support-section-heading {
+  margin-bottom: 38px;
+}
+
+.support-section-heading h2 {
+  margin-bottom: 10px;
+  color: #222222;
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: -0.7px;
+}
+
+.support-section-heading p {
+  margin: 0;
+  color: #888888;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Category cards */
+
+.support-category-card {
+  height: 100%;
+  min-height: 310px;
+  padding: 25px 24px;
+  background: #ffffff;
+  border: 1px solid #e9e9e9;
+  border-radius: 4px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.support-category-card:hover {
+  border-color: #cbdcf0;
+  box-shadow: 0 7px 22px rgba(0, 0, 0, 0.045);
+}
+
+/* Category icon */
+
+.category-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  margin-bottom: 19px;
+  background: #f1f6fc;
+  border-radius: 4px;
+  font-size: 20px;
+}
+
+/* Category title */
+
+.support-category-card h3 {
+  margin-bottom: 9px;
+  color: #222222;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+
+.support-category-card > p {
+  min-height: 42px;
+  margin-bottom: 19px;
+  color: #888888;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* Category topic links */
+
+.category-topics {
+  display: flex;
+  flex-direction: column;
+}
+
+.category-topics a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+  color: #387ed1;
+  font-size: 12px;
+  line-height: 1.5;
+  text-decoration: none;
+  border-top: 1px solid #f0f0f0;
+  transition: color 0.2s ease;
+}
+
+.category-topics a span {
+  color: #a0a0a0;
+  font-size: 15px;
+  transition:
+    transform 0.2s ease,
+    color 0.2s ease;
+}
+
+.category-topics a:hover {
+  color: #245b9d;
+}
+
+.category-topics a:hover span {
+  color: #387ed1;
+  transform: translateX(3px);
+}
+
+/* Empty search result */
+
+.no-results {
+  padding: 55px 20px;
+  background: #fafafa;
+  border: 1px solid #eeeeee;
+  border-radius: 4px;
+}
+
+.no-results h3 {
+  margin-bottom: 10px;
+  color: #333333;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.no-results p {
+  margin: 0;
+  color: #888888;
+  font-size: 14px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .support-hero {
+    padding-bottom: 60px;
+  }
+
+  .support-navbar {
+    padding-bottom: 35px;
+  }
+
+  .support-hero-content {
+    padding-top: 45px;
+  }
+
+  .support-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .featured-card {
+    margin-top: 30px;
+    margin-left: 0;
+  }
+
+  .support-tickets {
+    padding: 60px 0;
+  }
+
+  .support-category-card {
+    min-height: 300px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+  .support-hero {
+    padding: 25px 0 45px;
+  }
+
+  .support-navbar {
+    padding-bottom: 25px;
+  }
+
+  .support-navbar h4 {
+    font-size: 17px;
+  }
+
+  .track-ticket-btn {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
+  .support-hero-content {
+    padding-top: 35px;
+  }
+
+  .support-hero-content h1 {
+    font-size: 30px;
+    letter-spacing: -0.8px;
+  }
+
+  .support-hero-content > .col-md-7 > p {
+    font-size: 13px;
+  }
+
+  .support-search {
+    height: 51px;
+  }
+
+  .support-search input {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+
+  .quick-links {
+    gap: 10px 13px;
+  }
+
+  .quick-links span,
+  .quick-links a {
+    font-size: 11px;
+  }
+
+  .featured-card {
+    max-width: 100%;
+    margin-top: 35px;
+    padding: 23px;
+  }
+
+  .featured-card h3 {
+    font-size: 20px;
+  }
+
+  .support-tickets {
+    padding: 48px 0;
+  }
+
+  .support-section-heading {
+    margin-bottom: 27px;
+  }
+
+  .support-section-heading h2 {
+    font-size: 24px;
+  }
+
+  .support-category-card {
+    min-height: auto;
+    padding: 23px 20px;
+  }
+
+  .support-category-card > p {
+    min-height: auto;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .support-hero-content h1 {
+    font-size: 27px;
+  }
+
+  .support-search input {
+    font-size: 11px;
+  }
+
+  .support-section-heading h2 {
+    font-size: 22px;
+  }
+
+  .support-category-card h3 {
+    font-size: 16px;
+  }
+
+  .category-topics a {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,91 @@
+/* ================================
+   POSITIONS PAGE
+================================ */
+
+.content .title {
+  margin-bottom: 28px;
+  color: #424242;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+/* Positions Table */
+
+.content .order-table {
+  width: 100%;
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 4px;
+}
+
+.content .order-table table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.content .order-table th {
+  padding: 16px 18px;
+  color: #999999;
+  background: #fafafa;
+  border-bottom: 1px solid #eeeeee;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: right;
+}
+
+.content .order-table th:first-child,
+.content .order-table td:first-child {
+  text-align: left;
+  padding-left: 22px;
+}
+
+.content .order-table td {
+  padding: 16px 18px;
+  color: #444444;
+  border-bottom: 1px solid #f1f1f1;
+  text-align: right;
+  font-size: 13px;
+}
+
+.content .order-table tr:last-child td {
+  border-bottom: none;
+}
+
+.content .order-table tbody tr:hover td {
+  background: #fafafa;
+}
+
+/* Profit and Loss */
+
+.content .order-table td.profit {
+  color: #26a69a;
+  font-weight: 500;
+}
+
+.content .order-table td.loss {
+  color: #df514c;
+  font-weight: 500;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .content .order-table table {
+    min-width: 700px;
+  }
+}
+
+@media (max-width: 600px) {
+  .content .title {
+    font-size: 19px;
+    margin-bottom: 20px;
+  }
+
+  .content .order-table th,
+  .content .order-table td {
+    padding: 13px 14px;
+  }
+}
